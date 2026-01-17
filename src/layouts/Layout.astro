@@ -1,0 +1,23 @@
+---
+import "../styles/global.css";
+
+const {
+  title = "@example/minimal",
+  description = "My musings about the Astro framework",
+} = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@example/minimal</title>
+  </head>
+  <body class="bg-neutral-950 text-neutral-100 min-h-screen font-sans">
+    <main class="max-w-3xl mx-auto p-6">
+      <!-- MDX / page content will be inserted here -->
+      <slot />
+      <p class="text-red-500">If you see this, layout works!</p>
+    </main>
+  </body>
+</html>
